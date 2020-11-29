@@ -3,8 +3,8 @@
 TweeQuery is a web application that able to make some queries on Twitter for special keywords which is given by user.
 
 # 2.Functional Requirements
-## 2.1. Login&Sign-in Processes Management
-### 2.1.1. Sign-in Process
+## 2.1. Login&Sign-up Processes Management
+### 2.1.1. Sign-up Process
 * Visitors shall type their username, password and email to the register form in order to the sign-in to the system.
 * System shall check whether the username and e-mail is exist in the database or not.
 * System shall send an confirmation e-mail to the user's mail address in order to confirm mail address.
