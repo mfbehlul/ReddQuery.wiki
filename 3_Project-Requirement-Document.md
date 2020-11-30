@@ -27,3 +27,5 @@ TweeQuery is a web application that able to make some queries on Twitter for spe
 ### 2.2.3. Delete the Query Results
 * Users shall be allowed to delete the saved queries.
 
+# 3.Nonfunctional Requirements
+* System shall store the user information safely in order to preserve user information from the attacks.
