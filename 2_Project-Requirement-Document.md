@@ -1,6 +1,6 @@
 # 1.Introduction
 
-TweeQuery is a web application that able to make some queries on Twitter for special keywords which is given by user.
+ReddQuery is a web application that able to make some queries on Reddit for special keywords which is given by user.
 
 # 2.Functional Requirements
 ## 2.1. Login&Sign-up Processes Management
