@@ -3,6 +3,9 @@ In this section, you can check out my researches and efforts tracking table.
 
 | Task  | Duration  | Type of Work  |  Week |
 |---|---|---|---|
+| Creating the project and register page |2 hour  | Development| 6|
+| Installing django, python and venv | 2 hour  | Development| 6  |
+|Django course on youtube  | 4.5 hour  | Learning| 6  |
 | Prepare the class diagram  | 1 hour  | Design  | 5  |
 | Prepare the use case diagram  | 2 hour  | Design  | 5  |
 | Prepare the sequence diagram  | 1.5 hour  | Design  | 5  |
