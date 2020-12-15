@@ -1,1 +1,1 @@
-![](https://github.com/mfbehlul/swe573/blob/main/Software%20Design%20Documents/Gantt%20chart.png)
+![](https://github.com/mfbehlul/swe573/blob/main/Software%20Design%20Documents/Gantt%20chart_updated.png)
