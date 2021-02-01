@@ -3,8 +3,8 @@ In this section, you can check out my researches and efforts tracking table.
 
 | Task  | Duration  | Type of Work  |  Week |
 |---|---|---|---|
-| Test&final deployment |8 hours  | Development| 6|
-| Save,fetch and delete functions creation | 7 hours  | Development| 6  |
+| Test&final deployment |8 hours  | Development| 13|
+| Save,fetch and delete functions creation | 7 hours  | Development| 12  |
 |Sentiment analysis functions integrating| 9 hours  | Development| 11|
 | Frontend improving |5 hours  | Development| 10|
 | Integrating the bootstrap template | 4 hours  | Development| 10  |
