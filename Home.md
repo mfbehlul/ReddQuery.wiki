@@ -3,6 +3,18 @@ In this section, you can check out my researches and efforts tracking table.
 
 | Task  | Duration  | Type of Work  |  Week |
 |---|---|---|---|
+| Test&final deployment |8 hours  | Development| 6|
+| Save,fetch and delete functions creation | 7 hours  | Development| 6  |
+|Sentiment analysis functions integrating| 9 hours  | Development| 11|
+| Frontend improving |5 hours  | Development| 10|
+| Integrating the bootstrap template | 4 hours  | Development| 10  |
+|Integrating the PostgreSQL | 4 hours  | Development| 9  |
+| Fetching data from reddit api |7 hours  | Development| 9|
+| Login&Register and Home page creation | 6 hours  | Development| 8  |
+| Deploying the project on heroku |8 hours  | Development| 8|
+| Installing heroku| 2 hours  | Development| 7  |
+|Heroku course on youtube  | 4.5 hours  | Learning| 7  |
+|Docker course on youtube  | 3 hours  | Learning| 7  |
 | Creating the project and register page |2 hours  | Development| 6|
 | Installing django, python and venv | 2 hours  | Development| 6  |
 |Django course on youtube  | 4.5 hours  | Learning| 6  |
